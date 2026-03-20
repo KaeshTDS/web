@@ -1,0 +1,1 @@
+Upload to GitHub, then deploy with Vercel and connect learnuvalabs.com

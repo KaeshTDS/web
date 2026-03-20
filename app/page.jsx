@@ -1,0 +1,1 @@
+export default function Home(){return <main style={{padding:'40px',background:'#000',color:'#fff',minHeight:'100vh'}}><h1>Learnuva Labs</h1><p>Discover. Learn. Grow.</p></main>}
